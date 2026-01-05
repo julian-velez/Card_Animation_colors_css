@@ -1,0 +1,84 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0b0b0b;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTENEDOR SLIDER */
+body {
+    gap: 20px;
+}
+
+/* BASE DE LAS CAJAS */
+.colors-1,
+.colors-2,
+.colors-3,
+.colors-4,
+.colors-5 {
+    width: 220px;
+    height: 300px;
+    border-radius: 25px;
+    transition: 
+        width 0.5s ease,
+        transform 0.5s ease,
+        filter 0.5s ease;
+    cursor: pointer;
+    filter: brightness(0.7);
+}
+
+/* EFECTO GLOBAL */
+body:hover .colors-1,
+body:hover .colors-2,
+body:hover .colors-3,
+body:hover .colors-4,
+body:hover .colors-5 {
+    width: 180px;
+}
+
+/* HOVER INDIVIDUAL */
+.colors-1:hover,
+.colors-2:hover,
+.colors-3:hover,
+.colors-4:hover,
+.colors-5:hover {
+    width: 340px;
+    transform: translateY(-10px);
+    filter: brightness(1);
+}
+
+/* COLORES */
+.colors-1 {
+    background: linear-gradient(135deg, #ff512f, #f09819);
+}
+.colors-2 {
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+.colors-3 {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+.colors-4 {
+    background: linear-gradient(135deg, #c471f5, #fa71cd);
+}
+.colors-5 {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* SOMBRA */
+.colors-1,
+.colors-2,
+.colors-3,
+.colors-4,
+.colors-5 {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
